@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name:       Comment Control
- * Plugin URI:        https://protoxen.com/comment-control/
+ * Plugin Name:       ProtoXen Comment Control
+ * Plugin URI:        https://protoxen.com/products/comment-control/
  * Description:       Ultra-fast, zero-bloat comment governance, invisible anti-spam shield, privacy protection, and SEO optimization.
  * Version:           1.0.0
  * Requires at least: 6.0
